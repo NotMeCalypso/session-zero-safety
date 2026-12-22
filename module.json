@@ -1,0 +1,23 @@
+{
+  "id": "session-zero-safety",
+  "title": "Session Zero Safety Tools",
+  "description": "Walk your players through safety tools in session zero. The GM picks and orders the tools, launches a shared guided window, players confirm each tool and add to shared Lines/Veils lists and a free-form comfort matrix, and a journal with everything is created at the end.",
+  "version": "1.0.0",
+  "authors": [
+    { "name": "NotMe" }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/main.css"],
+  "socket": true,
+  "url": "https://github.com/NotMeCalypso/session-zero-safety",
+  "manifest": "https://github.com/NotMeCalypso/session-zero-safety/releases/latest/download/module.json",
+  "download": "https://github.com/NotMeCalypso/session-zero-safety/releases/download/v1.0.0/session-zero-safety-1.0.0.zip",
+  "bugs": "https://github.com/NotMeCalypso/session-zero-safety/issues",
+  "changelog": "https://github.com/NotMeCalypso/session-zero-safety/blob/main/CHANGELOG.md",
+  "readme": "https://github.com/NotMeCalypso/session-zero-safety/blob/main/README.md",
+  "license": "https://github.com/NotMeCalypso/session-zero-safety/blob/main/LICENSE"
+}
